@@ -1,0 +1,51 @@
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ===== 密钥 / 敏感信息（最重要，千万别提交）=====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+config.local.*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ===== Node.js =====
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+temp/
+tmp/
